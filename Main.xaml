@@ -1,0 +1,568 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Main" VisualBasic.Settings="{x:Null}" sap2010:Annotation.AnnotationText="UPTF00000088eyI8SGVscExpbms+a19fQmFja2luZ0ZpZWxkIjpudWxsLCI8SW5pdGlhbFRvb2x0aXA+a19fQmFja2luZ0ZpZWxkIjpudWxsLCI8VmVyc2lvbj5rX19CYWNraW5nRmllbGQiOjF9" sap:VirtualizedContainerService.HintSize="1794,3705" sap2010:WorkflowViewState.IdRef="ActivityBuilder_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:s="clr-namespace:System;assembly=System.Private.CoreLib" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Data;assembly=System.Data.Common" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Core.Activities.SAP</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>UiPath.UIAutomationNext.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.CV</x:String>
+      <x:String>System.Numerics</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.Xml.Serialization</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.ExtractData</x:String>
+      <x:String>UiPath.Excel</x:String>
+      <x:String>UiPath.Excel.Activities</x:String>
+      <x:String>System.Activities.Runtime.Collections</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities.Models</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>PresentationCore</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Testing.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Mail.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>NPOI</AssemblyReference>
+      <AssemblyReference>System.Memory.Data</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>System.Runtime.Numerics</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.Private.Xml</AssemblyReference>
+      <AssemblyReference>System.Data.SqlClient</AssemblyReference>
+      <AssemblyReference>UiPath.Excel</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="964,3640" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <Sequence sap:VirtualizedContainerService.HintSize="902,3552" sap2010:WorkflowViewState.IdRef="Sequence_2">
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+      <uix:NApplicationCard AttachMode="ByInstance" CloseMode="Never" DisplayName="Use Browser Chrome: Portal del Socio" sap:VirtualizedContainerService.HintSize="840,3441" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InteractionMode="DebuggerApi" ScopeGuid="ce331224-6b87-44e7-a222-beec344871a9" Version="V2" WindowResize="Maximize">
+        <uix:NApplicationCard.Body>
+          <ActivityAction x:TypeArguments="x:Object">
+            <ActivityAction.Argument>
+              <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+            </ActivityAction.Argument>
+            <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="806,3201" sap2010:WorkflowViewState.IdRef="Sequence_4">
+              <Sequence.Variables>
+                <Variable x:TypeArguments="scg:List(x:String)" Name="strSectorList" />
+                <Variable x:TypeArguments="sd:DataTable" Name="dtEmpresaTabla" />
+                <Variable x:TypeArguments="x:String" Name="strIconoClass" />
+              </Sequence.Variables>
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+              <ui:BuildDataTable DataTable="[dtEmpresaTabla]" DisplayName="Build Data Table" sap:VirtualizedContainerService.HintSize="744,100" sap2010:WorkflowViewState.IdRef="BuildDataTable_1" TableInfo="&lt;NewDataSet&gt;&#xD;&#xA;  &lt;xs:schema id=&quot;NewDataSet&quot; xmlns=&quot;&quot; xmlns:xs=&quot;http://www.w3.org/2001/XMLSchema&quot; xmlns:msdata=&quot;urn:schemas-microsoft-com:xml-msdata&quot;&gt;&#xD;&#xA;    &lt;xs:element name=&quot;NewDataSet&quot; msdata:IsDataSet=&quot;true&quot; msdata:MainDataTable=&quot;TableName&quot; msdata:UseCurrentLocale=&quot;true&quot;&gt;&#xD;&#xA;      &lt;xs:complexType&gt;&#xD;&#xA;        &lt;xs:choice minOccurs=&quot;0&quot; maxOccurs=&quot;unbounded&quot;&gt;&#xD;&#xA;          &lt;xs:element name=&quot;TableName&quot;&gt;&#xD;&#xA;            &lt;xs:complexType&gt;&#xD;&#xA;              &lt;xs:sequence&gt;&#xD;&#xA;                &lt;xs:element name=&quot;Empresa&quot; msdata:Caption=&quot;&quot; type=&quot;xs:string&quot; minOccurs=&quot;0&quot; /&gt;&#xD;&#xA;                &lt;xs:element name=&quot;País&quot; msdata:Caption=&quot;&quot; type=&quot;xs:string&quot; minOccurs=&quot;0&quot; /&gt;&#xD;&#xA;                &lt;xs:element name=&quot;Teléfono&quot; msdata:Caption=&quot;&quot; type=&quot;xs:string&quot; minOccurs=&quot;0&quot; /&gt;&#xD;&#xA;                &lt;xs:element name=&quot;Email&quot; msdata:Caption=&quot;&quot; type=&quot;xs:string&quot; minOccurs=&quot;0&quot; /&gt;&#xD;&#xA;                &lt;xs:element name=&quot;Sector&quot; msdata:Caption=&quot;&quot; type=&quot;xs:string&quot; minOccurs=&quot;0&quot; /&gt;&#xD;&#xA;                &lt;xs:element name=&quot;Grupo&quot; msdata:Caption=&quot;&quot; type=&quot;xs:string&quot; minOccurs=&quot;0&quot; /&gt;&#xD;&#xA;                &lt;xs:element name=&quot;Familia&quot; msdata:Caption=&quot;&quot; type=&quot;xs:string&quot; minOccurs=&quot;0&quot; /&gt;&#xD;&#xA;                &lt;xs:element name=&quot;Dirección&quot; msdata:Caption=&quot;&quot; type=&quot;xs:string&quot; minOccurs=&quot;0&quot; /&gt;&#xD;&#xA;                &lt;xs:element name=&quot;Actividad&quot; msdata:Caption=&quot;&quot; type=&quot;xs:string&quot; minOccurs=&quot;0&quot; /&gt;&#xD;&#xA;                &lt;xs:element name=&quot;Representante_x0020_Principal&quot; msdata:Caption=&quot;&quot; type=&quot;xs:string&quot; minOccurs=&quot;0&quot; /&gt;&#xD;&#xA;                &lt;xs:element name=&quot;Link_x0020_Empresarial&quot; msdata:Caption=&quot;&quot; type=&quot;xs:string&quot; minOccurs=&quot;0&quot; /&gt;&#xD;&#xA;              &lt;/xs:sequence&gt;&#xD;&#xA;            &lt;/xs:complexType&gt;&#xD;&#xA;          &lt;/xs:element&gt;&#xD;&#xA;        &lt;/xs:choice&gt;&#xD;&#xA;      &lt;/xs:complexType&gt;&#xD;&#xA;    &lt;/xs:element&gt;&#xD;&#xA;  &lt;/xs:schema&gt;&#xD;&#xA;&lt;/NewDataSet&gt;" />
+              <Assign sap:VirtualizedContainerService.HintSize="744,122" sap2010:WorkflowViewState.IdRef="Assign_1">
+                <Assign.To>
+                  <OutArgument x:TypeArguments="scg:List(x:String)">[strSectorList]</OutArgument>
+                </Assign.To>
+                <Assign.Value>
+                  <InArgument x:TypeArguments="scg:List(x:String)">[new List(of string)From{"TRANSPORTE Y LOGISTICA","CONSTRUCCIÓN E INMOBILIARIO","HOGAR Y OFICINA","TEC. DE INFORMACIÓN Y COM.","TURISMO Y ESPARCIMIENTO","SERVICIOS PROFESIONALES","INDUSTRIA, ENERGÍA Y AGUA","DESARROLLO HUMANO","SALUD Y QUÍMICOS","BANCA, FINANZAS Y SEGUROS","ALIMENTACIÓN","AGROPECUARIO","AUTOMOTORES Y EQUIPOS PESADOS","ARTÍCULOS PERSONALES"}]</InArgument>
+                </Assign.Value>
+              </Assign>
+              <ui:ForEach x:TypeArguments="x:Object" CurrentIndex="{x:Null}" DisplayName="For Each" sap:VirtualizedContainerService.HintSize="744,2561" sap2010:WorkflowViewState.IdRef="ForEach`1_1" Values="[strSectorList]">
+                <ui:ForEach.Body>
+                  <ActivityAction x:TypeArguments="x:Object">
+                    <ActivityAction.Argument>
+                      <DelegateInArgument x:TypeArguments="x:Object" Name="currentItem" />
+                    </ActivityAction.Argument>
+                    <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="710,2357" sap2010:WorkflowViewState.IdRef="Sequence_5">
+                      <Sequence.Variables>
+                        <Variable x:TypeArguments="x:Int32" Name="intIndexRow" />
+                        <Variable x:TypeArguments="x:Int32" Name="intPageCount" />
+                      </Sequence.Variables>
+                      <sap:WorkflowViewStateService.ViewState>
+                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                        </scg:Dictionary>
+                      </sap:WorkflowViewStateService.ViewState>
+                      <uix:NSelectItem DisplayName="Select Item '--Seleccione un Sector--'" sap:VirtualizedContainerService.HintSize="648,197" sap2010:WorkflowViewState.IdRef="NSelectItem_1" Item="[currentItem.ToString]" ScopeIdentifier="ce331224-6b87-44e7-a222-beec344871a9" Version="V3">
+                        <uix:NSelectItem.Items>
+                          <scg:List x:TypeArguments="x:String" Capacity="16">
+                            <x:String>--Seleccione un Sector--</x:String>
+                            <x:String>PUBLICIDAD Y COMUNICACIONES</x:String>
+                            <x:String>TRANSPORTE Y LOGISTICA</x:String>
+                            <x:String>CONSTRUCCIÓN E INMOBILIARIO</x:String>
+                            <x:String>HOGAR Y OFICINA</x:String>
+                            <x:String>TEC. DE INFORMACIÓN Y COM.</x:String>
+                            <x:String>TURISMO Y ESPARCIMIENTO</x:String>
+                            <x:String>SERVICIOS PROFESIONALES</x:String>
+                            <x:String>INDUSTRIA, ENERGÍA Y AGUA</x:String>
+                            <x:String>DESARROLLO HUMANO</x:String>
+                            <x:String>SALUD Y QUÍMICOS</x:String>
+                            <x:String>BANCA, FINANZAS Y SEGUROS</x:String>
+                            <x:String>ALIMENTACIÓN</x:String>
+                            <x:String>AGROPECUARIO</x:String>
+                            <x:String>AUTOMOTORES Y EQUIPOS PESADOS</x:String>
+                            <x:String>ARTÍCULOS PERSONALES</x:String>
+                          </scg:List>
+                        </uix:NSelectItem.Items>
+                        <uix:NSelectItem.Target>
+                          <uix:TargetAnchorable BrowserURL="https://mi.panacamara.com/directorio-socios?_csrfToken=mBekYpEXFP9I5VcXjs%2FeVAq1iGalh6VBwGCWsiF0lsd4ol2UWdaq6ar8J6aG433TKqPe8DS2TvmioDn4Er76cAyd3XbG16XhbI29UcS2wXj1Uq7UFRGi%2FxvBPKNo5Z%2FcmJ9DxL%2FQTbFLlOrFA4N%2Bmg%3D%3D&amp;razon_comercial=&amp;sector=&amp;grupo=&amp;_search=1" CvElementArea="787, 364, 361, 43" CvType="InputBox" DesignTimeRectangle="790, 367, 356, 38" DesignTimeScaleFactor="1" ElementType="DropDown" FullSelectorArgument="&lt;webctrl tag='SELECT' innertext='*' name='sector' type='select' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='SELECT' innertext='*' name='sector' type='select' class='form-control' aaname='' /&gt;" Guid="f7420bab-eaf6-4965-beff-748785876b7b" ImageBase64="" InformativeScreenshot="8b2bf05d194930a5f42b4a09ab76f09a.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Portal del Socio' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V3" Visibility="Interactive">
+                            <uix:TargetAnchorable.Anchors>
+                              <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                <uix:Target CvElementArea="380, 157, 75, 75" CvType="Icon" DesignTimeRectangle="383, 160, 70, 70" ElementType="Icon" FullSelectorArgument="&lt;webctrl tag='IMG' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='IMG' type='' class='' aaname='' /&gt;" ImageBase64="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" SearchSteps="FuzzySelector, CV" />
+                              </scg:List>
+                            </uix:TargetAnchorable.Anchors>
+                          </uix:TargetAnchorable>
+                        </uix:NSelectItem.Target>
+                      </uix:NSelectItem>
+                      <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Buscar'" sap:VirtualizedContainerService.HintSize="648,197" sap2010:WorkflowViewState.IdRef="NClick_1" InteractionMode="Simulate" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="ce331224-6b87-44e7-a222-beec344871a9" Version="V3">
+                        <uix:NClick.Target>
+                          <uix:TargetAnchorable BrowserURL="https://mi.panacamara.com/directorio-socios?_csrfToken=mBekYpEXFP9I5VcXjs%2FeVAq1iGalh6VBwGCWsiF0lsd4ol2UWdaq6ar8J6aG433TKqPe8DS2TvmioDn4Er76cAyd3XbG16XhbI29UcS2wXj1Uq7UFRGi%2FxvBPKNo5Z%2FcmJ9DxL%2FQTbFLlOrFA4N%2Bmg%3D%3D&amp;razon_comercial=&amp;sector=&amp;grupo=&amp;_search=1" CvElementArea="1417, 419, 116, 39" CvTextArea="1438, 430, 74, 15" CvTextArgument="BUSCAR" CvType="Button" DesignTimeRectangle="1419, 421, 113, 36" DesignTimeScaleFactor="1" ElementType="Button" FullSelectorArgument="&lt;webctrl name='_search' tag='BUTTON' aaname='Buscar' type='submit' /&gt;" FuzzySelectorArgument="&lt;webctrl name='_search' tag='BUTTON' aaname='Buscar' type='submit' class='btn-primary btn' check:text='Buscar' /&gt;" Guid="e558f6ca-796e-4587-8766-fd3539bbb9a0" InformativeScreenshot="9d96a19000733eb419fedd6f8cf8199c.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Portal del Socio' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V3" Visibility="Interactive">
+                            <uix:TargetAnchorable.Anchors>
+                              <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                <uix:Target CvElementArea="1303, 418, 113, 40" CvTextArea="1323, 430, 72, 15" CvTextArgument="LIMPIAR" CvType="Button" DesignTimeRectangle="1304, 421, 111, 36" ElementType="Button" FullSelectorArgument="&lt;webctrl tag='BUTTON' aaname='Limpiar' name='_clear' type='submit' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='BUTTON' aaname='Limpiar' name='_clear' type='submit' class='btn-secondary btn' check:text='Limpiar' /&gt;" SearchSteps="Selector, FuzzySelector, CV" />
+                              </scg:List>
+                            </uix:TargetAnchorable.Anchors>
+                          </uix:TargetAnchorable>
+                        </uix:NClick.Target>
+                      </uix:NClick>
+                      <Assign sap:VirtualizedContainerService.HintSize="648,122" sap2010:WorkflowViewState.IdRef="Assign_4">
+                        <Assign.To>
+                          <OutArgument x:TypeArguments="x:Int32">[intIndexRow]</OutArgument>
+                        </Assign.To>
+                        <Assign.Value>
+                          <InArgument x:TypeArguments="x:Int32">2</InArgument>
+                        </Assign.Value>
+                      </Assign>
+                      <Assign sap:VirtualizedContainerService.HintSize="648,122" sap2010:WorkflowViewState.IdRef="Assign_6">
+                        <Assign.To>
+                          <OutArgument x:TypeArguments="x:Int32">[intPageCount]</OutArgument>
+                        </Assign.To>
+                        <Assign.Value>
+                          <InArgument x:TypeArguments="x:Int32">2</InArgument>
+                        </Assign.Value>
+                      </Assign>
+                      <ui:InterruptibleWhile CurrentIndex="{x:Null}" Condition="True" DisplayName="While" sap:VirtualizedContainerService.HintSize="648,1634" sap2010:WorkflowViewState.IdRef="InterruptibleWhile_2">
+                        <ui:InterruptibleWhile.Body>
+                          <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="614,1497" sap2010:WorkflowViewState.IdRef="Sequence_16">
+                            <Sequence.Variables>
+                              <Variable x:TypeArguments="x:String" Name="strLinkEmpresa" />
+                            </Sequence.Variables>
+                            <sap:WorkflowViewStateService.ViewState>
+                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                              </scg:Dictionary>
+                            </sap:WorkflowViewStateService.ViewState>
+                            <TryCatch DisplayName="Try Catch" sap:VirtualizedContainerService.HintSize="552,1307" sap2010:WorkflowViewState.IdRef="TryCatch_1">
+                              <TryCatch.Try>
+                                <Sequence sap:VirtualizedContainerService.HintSize="416,78" sap2010:WorkflowViewState.IdRef="Sequence_21">
+                                  <sap:WorkflowViewStateService.ViewState>
+                                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                      <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                      <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                    </scg:Dictionary>
+                                  </sap:WorkflowViewStateService.ViewState>
+                                  <uix:NGetAttributeGeneric x:TypeArguments="x:String" Attribute="href" DisplayName="Get Attribute '4EVER MAGIC CORPORATION'" sap:VirtualizedContainerService.HintSize="596,247" sap2010:WorkflowViewState.IdRef="NGetAttributeGeneric`1_1" Result="[strLinkEmpresa]" ScopeIdentifier="ce331224-6b87-44e7-a222-beec344871a9" Timeout="5" Version="V3">
+                                    <uix:NGetAttributeGeneric.Target>
+                                      <uix:TargetAnchorable BrowserURL="https://mi.panacamara.com/directorio-socios?_csrfToken=LRTmgMhqUkoLopT8Gx%2Fpixj%2FJ4D9%2BHn6y5M9%2FFjhEdc%2Fpgr%2F5pci45ciCBBljgao57Eg%2Fj4f5C8Xo3saS8O8xU%2FaHp1TB5I%2BfscSt5zJHcP%2BoQWabIQl71zFa8jXpBfWpUFscly9NsqGhhTLCSrUTA%3D%3D&amp;razon_comercial=&amp;sector=PUBLICIDAD+Y+COMUNICACIONES&amp;grupo=&amp;_search=1" CvTextArea="386, 572, 205, 14" CvTextArgument="4EVER MAGIC CORPORATION" CvType="Text" DesignTimeRectangle="388, 471, 202, 16" DesignTimeScaleFactor="1" ElementType="Text" FullSelectorArgument="[string.Format(&quot;&lt;webctrl tag='TABLE' /&gt;&lt;webctrl tableRow='{0}' tag='A' aaname='*' colName='             Empresa          ' /&gt;&quot;, intIndexRow)]" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl type='' tag='A' aaname='*' colName='             Empresa          ' class='' check:text='4EVER MAGIC CORPORATION' /&gt;" Guid="4fbaece6-9711-4465-aa4f-0b38cf20f67a" InformativeScreenshot="ce3855ff457be3ae3d3b35225df37967.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Portal del Socio' /&gt;" SearchSteps="Selector" Version="V3" Visibility="Interactive">
+                                        <uix:TargetAnchorable.Anchors>
+                                          <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                            <uix:Target CvTextArea="387, 525, 60, 16" CvTextArgument="Empresa" CvType="Text" DesignTimeRectangle="375, 410, 482, 46" ElementType="Text" FullSelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl tableRow='1' tag='TH' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl type='' tag='TH' class='' aaname='             Empresa          ' check:innerText='Empresa' /&gt;" SearchSteps="FuzzySelector, CV" />
+                                          </scg:List>
+                                        </uix:TargetAnchorable.Anchors>
+                                      </uix:TargetAnchorable>
+                                    </uix:NGetAttributeGeneric.Target>
+                                  </uix:NGetAttributeGeneric>
+                                  <uix:NApplicationCard AttachMode="ByInstance" CloseMode="IfOpenedByAppBrowser" DisplayName="Use Browser Chrome: Portal del Socio Data Table" sap:VirtualizedContainerService.HintSize="596,3098" sap2010:WorkflowViewState.IdRef="NApplicationCard_4" InteractionMode="DebuggerApi" OpenMode="Always" ScopeGuid="49ebf095-0423-4219-af2b-29b0f9295d6f" Version="V2" WindowResize="Maximize">
+                                    <uix:NApplicationCard.Body>
+                                      <ActivityAction x:TypeArguments="x:Object">
+                                        <ActivityAction.Argument>
+                                          <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+                                        </ActivityAction.Argument>
+                                        <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="562,2858" sap2010:WorkflowViewState.IdRef="Sequence_20">
+                                          <Sequence.Variables>
+                                            <Variable x:TypeArguments="x:String" Name="strDataEmpresa" />
+                                          </Sequence.Variables>
+                                          <sap:WorkflowViewStateService.ViewState>
+                                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                            </scg:Dictionary>
+                                          </sap:WorkflowViewStateService.ViewState>
+                                          <Sequence sap:VirtualizedContainerService.HintSize="500,2771" sap2010:WorkflowViewState.IdRef="Sequence_25">
+                                            <Sequence.Variables>
+                                              <Variable x:TypeArguments="x:String" Name="strDataPais" />
+                                              <Variable x:TypeArguments="x:String" Name="strDataTelefono" />
+                                              <Variable x:TypeArguments="x:String" Name="strDataEmail" />
+                                              <Variable x:TypeArguments="x:String" Name="strDataSector" />
+                                              <Variable x:TypeArguments="x:String" Name="strDataGrupo" />
+                                              <Variable x:TypeArguments="x:String" Name="strDataFamilia" />
+                                              <Variable x:TypeArguments="x:String" Name="strDataDireccion" />
+                                              <Variable x:TypeArguments="x:String" Name="strDataActividad" />
+                                              <Variable x:TypeArguments="x:String" Name="strDataRepresentante" />
+                                              <Variable x:TypeArguments="x:String" Name="strUrlEmpresarial" />
+                                            </Sequence.Variables>
+                                            <sap:WorkflowViewStateService.ViewState>
+                                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                              </scg:Dictionary>
+                                            </sap:WorkflowViewStateService.ViewState>
+                                            <uix:NGetText DisplayName="Get Text 'Empresa'" sap:VirtualizedContainerService.HintSize="438,197" sap2010:WorkflowViewState.IdRef="NGetText_13" ScopeIdentifier="49ebf095-0423-4219-af2b-29b0f9295d6f" TextString="[strDataEmpresa]" Version="V3">
+                                              <uix:NGetText.Target>
+                                                <uix:TargetAnchorable BrowserURL="https://mi.panacamara.com/directorio-socios/view/1358" CvTextArea="689, 421, 204, 13" CvType="AnyWordGroup" DesignTimeRectangle="678, 406, 845, 46" DesignTimeScaleFactor="1" ElementType="Text" FullSelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl tableRow='1' tag='TD' innertext='*' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl type='' tag='TD' class='' /&gt;" Guid="368ed5c6-0196-4a7f-9a4e-98da802f9fc2" InformativeScreenshot="99f856e03c256d369a4c90d388863bea.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Portal del Socio' /&gt;" SearchSteps="Selector" Version="V3" Visibility="Interactive">
+                                                  <uix:TargetAnchorable.Anchors>
+                                                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                                      <uix:Target CvTextArea="408, 421, 60, 16" CvTextArgument="Empresa" CvType="Text" DesignTimeRectangle="396, 406, 282, 46" ElementType="Text" FullSelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl tableRow='1' tag='TH' aaname='Empresa' colName='Empresa' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl type='' tag='TH' aaname='Empresa' colName='Empresa' class='col-3' check:text='Empresa' /&gt;" ImageBase64="" SearchSteps="Selector, FuzzySelector" />
+                                                    </scg:List>
+                                                  </uix:TargetAnchorable.Anchors>
+                                                </uix:TargetAnchorable>
+                                              </uix:NGetText.Target>
+                                            </uix:NGetText>
+                                            <uix:NGetText DisplayName="Get Text 'País'" sap:VirtualizedContainerService.HintSize="438,197" sap2010:WorkflowViewState.IdRef="NGetText_4" ScopeIdentifier="49ebf095-0423-4219-af2b-29b0f9295d6f" TextString="[strDataPais]" Version="V3">
+                                              <uix:NGetText.Target>
+                                                <uix:TargetAnchorable BrowserURL="https://mi.panacamara.com/directorio-socios/view/1358" DesignTimeRectangle="678, 452, 845, 46" DesignTimeScaleFactor="1" FullSelectorArgument="&lt;webctrl tableRow='2' tag='TD' rowName='País' /&gt;" FuzzySelectorArgument="&lt;webctrl type='' tag='TD' rowName='País' class='' aaname='' /&gt;" Guid="970c86d7-6cda-4896-922e-ba80ed2a8a4c" ImageBase64="" InformativeScreenshot="741952651e7cfc7a63d16e8c2fd7a354.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Portal del Socio' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V3" Visibility="Interactive">
+                                                  <uix:TargetAnchorable.Anchors>
+                                                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                                      <uix:Target CvTextArea="408, 466, 29, 14" CvTextArgument="Pais" CvType="Text" DesignTimeRectangle="396, 452, 282, 46" ElementType="Text" FullSelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl tableRow='2' tag='TH' innertext='País' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl type='' tag='TH' innertext='País' class='' aaname='País' check:text='País' /&gt;" SearchSteps="Selector, FuzzySelector" />
+                                                    </scg:List>
+                                                  </uix:TargetAnchorable.Anchors>
+                                                </uix:TargetAnchorable>
+                                              </uix:NGetText.Target>
+                                            </uix:NGetText>
+                                            <uix:NGetText DisplayName="Get Text 'Teléfono'" sap:VirtualizedContainerService.HintSize="438,197" sap2010:WorkflowViewState.IdRef="NGetText_12" ScopeIdentifier="49ebf095-0423-4219-af2b-29b0f9295d6f" TextString="[strDataTelefono]" Version="V3">
+                                              <uix:NGetText.Target>
+                                                <uix:TargetAnchorable BrowserURL="https://mi.panacamara.com/directorio-socios/view/1358" CvTextArea="689, 513, 96, 13" CvType="AnyWordGroup" DesignTimeRectangle="678, 498, 845, 46" DesignTimeScaleFactor="1" ElementType="Text" FullSelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl tableRow='3' tag='TD' innertext='*' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl type='' tag='TD' class='' /&gt;" Guid="bb55b8d0-dd70-403d-b6ea-f57054f6a600" ImageBase64="" InformativeScreenshot="eb72900c964e0106fe1c3ec075d7d74f.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Portal del Socio' /&gt;" SearchSteps="Selector" Version="V3" Visibility="Interactive">
+                                                  <uix:TargetAnchorable.Anchors>
+                                                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                                      <uix:Target CvTextArea="408, 513, 58, 13" CvTextArgument="Telefono" CvType="Text" DesignTimeRectangle="396, 498, 282, 46" ElementType="Text" FullSelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl tableRow='3' tag='TH' innertext='Teléfono' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl type='' tag='TH' innertext='Teléfono' class='' aaname='Teléfono' check:text='Teléfono' /&gt;" SearchSteps="Selector, FuzzySelector" />
+                                                    </scg:List>
+                                                  </uix:TargetAnchorable.Anchors>
+                                                </uix:TargetAnchorable>
+                                              </uix:NGetText.Target>
+                                            </uix:NGetText>
+                                            <uix:NGetText DisplayName="Get Text 'Email'" sap:VirtualizedContainerService.HintSize="438,197" sap2010:WorkflowViewState.IdRef="NGetText_10" ScopeIdentifier="49ebf095-0423-4219-af2b-29b0f9295d6f" TextString="[strDataEmail]" Version="V3">
+                                              <uix:NGetText.Target>
+                                                <uix:TargetAnchorable BrowserURL="https://mi.panacamara.com/directorio-socios/view/1358" CvTextArea="687, 558, 145, 17" CvType="AnyWordGroup" DesignTimeRectangle="678, 544, 845, 46" DesignTimeScaleFactor="1" ElementType="Text" FullSelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl tableRow='4' tag='TD' innertext='*' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl type='' tag='TD' class='' /&gt;" Guid="f89d1263-3c9b-4590-9851-b865f3e87d27" ImageBase64="" InformativeScreenshot="0ba3bce79d58ad7ac179d681743cf97a.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Portal del Socio' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V3" Visibility="Interactive">
+                                                  <uix:TargetAnchorable.Anchors>
+                                                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                                      <uix:Target CvTextArea="408, 559, 38, 13" CvTextArgument="Email" CvType="Text" DesignTimeRectangle="396, 544, 282, 46" ElementType="Text" FullSelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl tableRow='4' tag='TH' innertext='Email' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl type='' tag='TH' innertext='Email' class='' aaname='Email' check:text='Email' /&gt;" SearchSteps="Selector, FuzzySelector" />
+                                                    </scg:List>
+                                                  </uix:TargetAnchorable.Anchors>
+                                                </uix:TargetAnchorable>
+                                              </uix:NGetText.Target>
+                                            </uix:NGetText>
+                                            <uix:NGetText DisplayName="Get Text 'Sector'" sap:VirtualizedContainerService.HintSize="438,197" sap2010:WorkflowViewState.IdRef="NGetText_11" ScopeIdentifier="49ebf095-0423-4219-af2b-29b0f9295d6f" TextString="[strDataSector]" Version="V3">
+                                              <uix:NGetText.Target>
+                                                <uix:TargetAnchorable BrowserURL="https://mi.panacamara.com/directorio-socios/view/1358" CvTextArea="689, 605, 233, 13" CvType="AnyWordGroup" DesignTimeRectangle="678, 590, 845, 46" DesignTimeScaleFactor="1" ElementType="Text" FullSelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl tableRow='5' tag='TD' innertext='*' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl type='' tag='TD' class='' /&gt;" Guid="786007b7-09b0-4f10-b28c-1f2f9bbc8efb" ImageBase64="" InformativeScreenshot="1f489d04b7c3111c6bb31ebb72ca2c80.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Portal del Socio' /&gt;" SearchSteps="Selector" Version="V3" Visibility="Interactive">
+                                                  <uix:TargetAnchorable.Anchors>
+                                                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                                      <uix:Target CvTextArea="408, 605, 45, 13" CvTextArgument="Sector" CvType="Text" DesignTimeRectangle="396, 590, 282, 46" ElementType="Text" FullSelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl tableRow='5' tag='TH' innertext='Sector' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl type='' tag='TH' innertext='Sector' class='' aaname='Sector' check:text='Sector' /&gt;" SearchSteps="Selector, FuzzySelector" />
+                                                    </scg:List>
+                                                  </uix:TargetAnchorable.Anchors>
+                                                </uix:TargetAnchorable>
+                                              </uix:NGetText.Target>
+                                            </uix:NGetText>
+                                            <uix:NGetText DisplayName="Get Text 'Grupo'" sap:VirtualizedContainerService.HintSize="438,197" sap2010:WorkflowViewState.IdRef="NGetText_14" ScopeIdentifier="49ebf095-0423-4219-af2b-29b0f9295d6f" TextString="[strDataGrupo]" Version="V3">
+                                              <uix:NGetText.Target>
+                                                <uix:TargetAnchorable BrowserURL="https://mi.panacamara.com/directorio-socios/view/1358" CvTextArea="689, 651, 58, 13" CvType="AnyWordGroup" DesignTimeRectangle="678, 636, 845, 46" DesignTimeScaleFactor="1" ElementType="Text" FullSelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl tableRow='6' tag='TD' innertext='*' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl type='' tag='TD' class='' /&gt;" Guid="a4325cdf-276d-4df9-abf7-ea3511eb528e" ImageBase64="" InformativeScreenshot="9d67045eed4c8020a67d7efbf67a9fa6.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Portal del Socio' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V3" Visibility="Interactive">
+                                                  <uix:TargetAnchorable.Anchors>
+                                                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                                      <uix:Target CvTextArea="407, 651, 44, 16" CvTextArgument="Grupo" CvType="Text" DesignTimeRectangle="396, 636, 282, 46" ElementType="Text" FullSelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl tableRow='6' tag='TH' innertext='Grupo' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl type='' tag='TH' innertext='Grupo' class='' aaname='Grupo' check:text='Grupo' /&gt;" SearchSteps="Selector, FuzzySelector" />
+                                                    </scg:List>
+                                                  </uix:TargetAnchorable.Anchors>
+                                                </uix:TargetAnchorable>
+                                              </uix:NGetText.Target>
+                                            </uix:NGetText>
+                                            <uix:NGetText DisplayName="Get Text 'Familia'" sap:VirtualizedContainerService.HintSize="438,197" sap2010:WorkflowViewState.IdRef="NGetText_9" ScopeIdentifier="49ebf095-0423-4219-af2b-29b0f9295d6f" TextString="[strDataFamilia]" Version="V3">
+                                              <uix:NGetText.Target>
+                                                <uix:TargetAnchorable BrowserURL="https://mi.panacamara.com/directorio-socios/view/1358" CvTextArea="689, 697, 65, 16" CvType="AnyWordGroup" DesignTimeRectangle="678, 682, 845, 46" DesignTimeScaleFactor="1" ElementType="Text" FullSelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl tableRow='7' tag='TD' innertext='*' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl type='' tag='TD' class='' /&gt;" Guid="718d1ba4-5677-4406-b5b7-2cfdd3bd6639" ImageBase64="" InformativeScreenshot="06a435df275022a7d4670237e032b62e.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Portal del Socio' /&gt;" SearchSteps="Selector" Version="V3" Visibility="Interactive">
+                                                  <uix:TargetAnchorable.Anchors>
+                                                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                                      <uix:Target CvTextArea="408, 697, 49, 13" CvTextArgument="Familia" CvType="Text" DesignTimeRectangle="396, 682, 282, 46" ElementType="Text" FullSelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl tableRow='7' tag='TH' innertext='Familia' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl type='' tag='TH' innertext='Familia' class='' aaname='Familia' check:text='Familia' /&gt;" SearchSteps="Selector, FuzzySelector" />
+                                                    </scg:List>
+                                                  </uix:TargetAnchorable.Anchors>
+                                                </uix:TargetAnchorable>
+                                              </uix:NGetText.Target>
+                                            </uix:NGetText>
+                                            <uix:NGetText DisplayName="Get Text 'Dirección'" sap:VirtualizedContainerService.HintSize="438,197" sap2010:WorkflowViewState.IdRef="NGetText_8" ScopeIdentifier="49ebf095-0423-4219-af2b-29b0f9295d6f" TextString="[strDataDireccion]" Version="V3">
+                                              <uix:NGetText.Target>
+                                                <uix:TargetAnchorable BrowserURL="https://mi.panacamara.com/directorio-socios/view/1358" CvTextArea="690, 743, 480, 13" CvType="AnyWordGroup" DesignTimeRectangle="678, 728, 845, 46" DesignTimeScaleFactor="1" ElementType="Text" FullSelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl tableRow='8' tag='TD' innertext='*' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl type='' tag='TD' class='' /&gt;" Guid="61454fa4-dfc9-4497-9619-982bd692bc27" ImageBase64="" InformativeScreenshot="8d123e7ead2b2c64eda6d4a91baed208.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Portal del Socio' /&gt;" SearchSteps="Selector" Version="V3" Visibility="Interactive">
+                                                  <uix:TargetAnchorable.Anchors>
+                                                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                                      <uix:Target CvTextArea="408, 742, 64, 14" CvTextArgument="Direccion" CvType="Text" DesignTimeRectangle="396, 728, 282, 46" ElementType="Text" FullSelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl tableRow='8' tag='TH' innertext='Dirección' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl type='' tag='TH' innertext='Dirección' class='' aaname='Dirección' check:text='Dirección' /&gt;" SearchSteps="Selector, FuzzySelector" />
+                                                    </scg:List>
+                                                  </uix:TargetAnchorable.Anchors>
+                                                </uix:TargetAnchorable>
+                                              </uix:NGetText.Target>
+                                            </uix:NGetText>
+                                            <uix:NGetText DisplayName="Get Text 'Actividad'" sap:VirtualizedContainerService.HintSize="438,197" sap2010:WorkflowViewState.IdRef="NGetText_7" ScopeIdentifier="49ebf095-0423-4219-af2b-29b0f9295d6f" TextString="[strDataActividad]" Version="V3">
+                                              <uix:NGetText.Target>
+                                                <uix:TargetAnchorable BrowserURL="https://mi.panacamara.com/directorio-socios/view/1358" DesignTimeRectangle="678, 774, 845, 67" DesignTimeScaleFactor="1" ElementType="Text" FullSelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl tableRow='9' tag='TD' innertext='*' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl type='' tag='TD' class='' /&gt;" Guid="89f468bb-6c01-4e25-99f7-59324d2f39a2" ImageBase64="" InformativeScreenshot="52f473365020f37fe1fa636f5049db24.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Portal del Socio' /&gt;" SearchSteps="Selector" Version="V3" Visibility="Interactive">
+                                                  <uix:TargetAnchorable.Anchors>
+                                                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                                      <uix:Target CvTextArea="407, 789, 65, 13" CvTextArgument="Actividad" CvType="Text" DesignTimeRectangle="396, 774, 282, 67" ElementType="Text" FullSelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl tableRow='9' tag='TH' innertext='Actividad' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl type='' tag='TH' innertext='Actividad' class='' aaname='Actividad' check:text='Actividad' /&gt;" SearchSteps="Selector, FuzzySelector" />
+                                                    </scg:List>
+                                                  </uix:TargetAnchorable.Anchors>
+                                                </uix:TargetAnchorable>
+                                              </uix:NGetText.Target>
+                                            </uix:NGetText>
+                                            <uix:NGetText DisplayName="Get Text 'Representante Principal'" sap:VirtualizedContainerService.HintSize="438,197" sap2010:WorkflowViewState.IdRef="NGetText_6" ScopeIdentifier="49ebf095-0423-4219-af2b-29b0f9295d6f" TextString="[strDataRepresentante]" Version="V3">
+                                              <uix:NGetText.Target>
+                                                <uix:TargetAnchorable BrowserURL="https://mi.panacamara.com/directorio-socios/view/1358" CvTextArea="690, 902, 160, 16" CvType="AnyWordGroup" DesignTimeRectangle="678, 887, 845, 46" DesignTimeScaleFactor="1" ElementType="Text" FullSelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl tableRow='11' tag='TD' innertext='*' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl type='' tag='TD' class='' /&gt;" Guid="3f6e728d-3487-4519-ae12-3465eaa6c1c0" ImageBase64="" InformativeScreenshot="d8d3194b298012399e7f29b0464ecfa3.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Portal del Socio' /&gt;" SearchSteps="Selector" Version="V3" Visibility="Interactive">
+                                                  <uix:TargetAnchorable.Anchors>
+                                                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                                      <uix:Target CvTextArea="407, 902, 163, 16" CvTextArgument="Representante Principal" CvType="Text" DesignTimeRectangle="396, 887, 282, 46" ElementType="Text" FullSelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl tableRow='11' tag='TH' innertext='                   Representante Principal                ' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl type='' tag='TH' innertext='                   Representante Principal                ' class='' aaname='                   Representante Principal                ' check:text='Representante Principal' /&gt;" SearchSteps="Selector, FuzzySelector" />
+                                                    </scg:List>
+                                                  </uix:TargetAnchorable.Anchors>
+                                                </uix:TargetAnchorable>
+                                              </uix:NGetText.Target>
+                                            </uix:NGetText>
+                                            <TryCatch DisplayName="Try Catch" sap:VirtualizedContainerService.HintSize="438,475" sap2010:WorkflowViewState.IdRef="TryCatch_2">
+                                              <TryCatch.Try>
+                                                <uix:NGetAttributeGeneric x:TypeArguments="x:String" Attribute="href" DisplayName="Get Attribute 'I'" sap:VirtualizedContainerService.HintSize="334,207" sap2010:WorkflowViewState.IdRef="NGetAttributeGeneric`1_2" Result="[strUrlEmpresarial]" ScopeIdentifier="49ebf095-0423-4219-af2b-29b0f9295d6f" Timeout="1" Version="V3">
+                                                  <uix:NGetAttributeGeneric.Target>
+                                                    <uix:TargetAnchorable BrowserURL="https://mi.panacamara.com/directorio-socios/view/1358" DesignTimeRectangle="1478, 368, 46, 37" DesignTimeScaleFactor="1" FullSelectorArgument="&lt;webctrl parentid='main' tag='A' class='nav-link' idx='3' /&gt;" FuzzySelectorArgument="&lt;webctrl parentid='main' tag='A' class='nav-link' type='' aaname='' /&gt;" Guid="f5b64fa3-33d5-46a2-b333-9afb916e1c75" InformativeScreenshot="b1f723943109c784e398b58c54d10416.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Portal del Socio' /&gt;" SearchSteps="Selector" Version="V3" Visibility="Interactive">
+                                                      <uix:TargetAnchorable.Anchors>
+                                                        <scg:List x:TypeArguments="uix:ITarget" Capacity="4">
+                                                          <uix:Target CvElementArea="1490, 376, 20, 20" CvType="Icon" DesignTimeRectangle="1494, 379, 14, 14" FullSelectorArgument="&lt;webctrl parentid='main' tag='I' class='fa fa-globe' /&gt;" FuzzySelectorArgument="&lt;webctrl parentid='main' tag='I' class='fa fa-globe' type='' aaname='' /&gt;" SearchSteps="Selector" />
+                                                        </scg:List>
+                                                      </uix:TargetAnchorable.Anchors>
+                                                    </uix:TargetAnchorable>
+                                                  </uix:NGetAttributeGeneric.Target>
+                                                </uix:NGetAttributeGeneric>
+                                              </TryCatch.Try>
+                                              <TryCatch.Catches>
+                                                <Catch x:TypeArguments="s:Exception" sap:VirtualizedContainerService.HintSize="404,22" sap2010:WorkflowViewState.IdRef="Catch`1_2">
+                                                  <sap:WorkflowViewStateService.ViewState>
+                                                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                      <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                                      <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                                    </scg:Dictionary>
+                                                  </sap:WorkflowViewStateService.ViewState>
+                                                  <ActivityAction x:TypeArguments="s:Exception">
+                                                    <ActivityAction.Argument>
+                                                      <DelegateInArgument x:TypeArguments="s:Exception" Name="exception" />
+                                                    </ActivityAction.Argument>
+                                                    <Assign sap:VirtualizedContainerService.HintSize="434,82" sap2010:WorkflowViewState.IdRef="Assign_11">
+                                                      <Assign.To>
+                                                        <OutArgument x:TypeArguments="x:String">[strUrlEmpresarial]</OutArgument>
+                                                      </Assign.To>
+                                                      <Assign.Value>
+                                                        <InArgument x:TypeArguments="x:String">
+                                                          <Literal x:TypeArguments="x:String" Value="" />
+                                                        </InArgument>
+                                                      </Assign.Value>
+                                                    </Assign>
+                                                  </ActivityAction>
+                                                </Catch>
+                                              </TryCatch.Catches>
+                                            </TryCatch>
+                                            <ui:AddDataRow DataRow="{x:Null}" ArrayRow="[{strDataEmpresa,strDataPais,strDataTelefono,strDataEmail,strDataSector,strDataGrupo,strDataFamilia,strDataDireccion,strDataActividad,strDataRepresentante, strUrlEmpresarial}]" DataTable="[dtEmpresaTabla]" DisplayName="Add Data Row" sap:VirtualizedContainerService.HintSize="438,211" sap2010:WorkflowViewState.IdRef="AddDataRow_2" />
+                                          </Sequence>
+                                        </Sequence>
+                                      </ActivityAction>
+                                    </uix:NApplicationCard.Body>
+                                    <uix:NApplicationCard.TargetApp>
+                                      <uix:TargetApp Area="-8, -8, 1936, 1048" BrowserType="Chrome" IconBase64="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" InformativeScreenshot="619ef6f2a49e1e279efaad4ad868b794.jpg" Selector="&lt;html app='chrome.exe' title='Portal del Socio' /&gt;" Title="Portal del Socio" Url="[&quot;mi.panacamara.com&quot; + strLinkEmpresa]" />
+                                    </uix:NApplicationCard.TargetApp>
+                                  </uix:NApplicationCard>
+                                </Sequence>
+                              </TryCatch.Try>
+                              <TryCatch.Catches>
+                                <Catch x:TypeArguments="s:Exception" sap:VirtualizedContainerService.HintSize="518,1105" sap2010:WorkflowViewState.IdRef="Catch`1_1">
+                                  <sap:WorkflowViewStateService.ViewState>
+                                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                      <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                    </scg:Dictionary>
+                                  </sap:WorkflowViewStateService.ViewState>
+                                  <ActivityAction x:TypeArguments="s:Exception">
+                                    <ActivityAction.Argument>
+                                      <DelegateInArgument x:TypeArguments="s:Exception" Name="exception" />
+                                    </ActivityAction.Argument>
+                                    <Sequence sap:VirtualizedContainerService.HintSize="512,1035" sap2010:WorkflowViewState.IdRef="Sequence_19">
+                                      <Sequence.Variables>
+                                        <Variable x:TypeArguments="x:Boolean" Name="boolFlechaForward" />
+                                      </Sequence.Variables>
+                                      <sap:WorkflowViewStateService.ViewState>
+                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                        </scg:Dictionary>
+                                      </sap:WorkflowViewStateService.ViewState>
+                                      <ui:UiElementExists DisplayName="Element Exists 'I'" Exists="[boolFlechaForward]" sap:VirtualizedContainerService.HintSize="450,147" sap2010:WorkflowViewState.IdRef="UiElementExists_1">
+                                        <ui:UiElementExists.Target>
+                                          <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="c0f2203b-352f-4493-9899-05b3af087c74" InformativeScreenshot="1391fbf0e02fc7aa509d3caa71596329" Selector="&lt;webctrl parentid='main' tag='I' class='fa fa-step-forward' isleaf='1' /&gt;" TimeoutMS="1">
+                                            <ui:Target.WaitForReady>
+                                              <InArgument x:TypeArguments="ui:WaitForReady" />
+                                            </ui:Target.WaitForReady>
+                                          </ui:Target>
+                                        </ui:UiElementExists.Target>
+                                      </ui:UiElementExists>
+                                      <If Condition="[boolFlechaForward]" sap:VirtualizedContainerService.HintSize="450,576" sap2010:WorkflowViewState.IdRef="If_4">
+                                        <If.Then>
+                                          <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="416,265" sap2010:WorkflowViewState.IdRef="Sequence_17">
+                                            <sap:WorkflowViewStateService.ViewState>
+                                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                              </scg:Dictionary>
+                                            </sap:WorkflowViewStateService.ViewState>
+                                            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Label'" sap:VirtualizedContainerService.HintSize="354,180" sap2010:WorkflowViewState.IdRef="NClick_3" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="ce331224-6b87-44e7-a222-beec344871a9" Version="V3">
+                                              <uix:NClick.Target>
+                                                <uix:TargetAnchorable BrowserURL="https://mi.panacamara.com/directorio-socios?_csrfToken=%2BpVmkTO6wMqBCDQLKJdYaimOUwymVHJhMw0lvhErv7dN%2BJTTmVH7KyOFA45mAPvMUC%2BoEvWAm6vAIvsLsBMuRcVwvmpgjyPfT7ZmO8dlFlgGPx3YJU6Ljy6b9eSoYs4eEeZn7F8zy64xGJwnwrWryA%3D%3D&amp;sector=PUBLICIDAD+Y+COMUNICACIONES&amp;_search=1&amp;page=4" CvElementArea="944, 822, 35, 38" CvTextArea="956, 833, 10, 13" CvTextArgument="2" CvType="Button" DesignTimeRectangle="945, 823, 34, 36" DesignTimeScaleFactor="1" ElementType="Text" FullSelectorArgument="[string.Format(&quot;&lt;webctrl aaname='{0}' class='page-link' parentid='main' tag='A' /&gt;&quot;, intPageCount)]" FuzzySelectorArgument="&lt;webctrl aaname='2' class='page-link' parentid='main' tag='A' type='' check:text='2' /&gt;" Guid="c14633f2-2457-4709-8732-cfd342936372" InformativeScreenshot="1022922588ff516fa30c4a908cbe7482.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Portal del Socio' /&gt;" SearchSteps="Selector" Version="V3" Visibility="Interactive" />
+                                              </uix:NClick.Target>
+                                            </uix:NClick>
+                                          </Sequence>
+                                        </If.Then>
+                                        <If.Else>
+                                          <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="416,133" sap2010:WorkflowViewState.IdRef="Sequence_18">
+                                            <sap:WorkflowViewStateService.ViewState>
+                                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                              </scg:Dictionary>
+                                            </sap:WorkflowViewStateService.ViewState>
+                                            <ui:Break sap:VirtualizedContainerService.HintSize="354,48" sap2010:WorkflowViewState.IdRef="Break_1" />
+                                          </Sequence>
+                                        </If.Else>
+                                      </If>
+                                      <Assign sap:VirtualizedContainerService.HintSize="450,122" sap2010:WorkflowViewState.IdRef="Assign_7">
+                                        <Assign.To>
+                                          <OutArgument x:TypeArguments="x:Int32">[intPageCount]</OutArgument>
+                                        </Assign.To>
+                                        <Assign.Value>
+                                          <InArgument x:TypeArguments="x:Int32">[intPageCount + 1]</InArgument>
+                                        </Assign.Value>
+                                      </Assign>
+                                      <Assign sap:VirtualizedContainerService.HintSize="450,105" sap2010:WorkflowViewState.IdRef="Assign_8">
+                                        <Assign.To>
+                                          <OutArgument x:TypeArguments="x:Int32">[intIndexRow]</OutArgument>
+                                        </Assign.To>
+                                        <Assign.Value>
+                                          <InArgument x:TypeArguments="x:Int32">1</InArgument>
+                                        </Assign.Value>
+                                      </Assign>
+                                    </Sequence>
+                                  </ActivityAction>
+                                </Catch>
+                              </TryCatch.Catches>
+                            </TryCatch>
+                            <Assign sap:VirtualizedContainerService.HintSize="552,105" sap2010:WorkflowViewState.IdRef="Assign_5">
+                              <Assign.To>
+                                <OutArgument x:TypeArguments="x:Int32">[intIndexRow]</OutArgument>
+                              </Assign.To>
+                              <Assign.Value>
+                                <InArgument x:TypeArguments="x:Int32">[intIndexRow + 1]</InArgument>
+                              </Assign.Value>
+                            </Assign>
+                          </Sequence>
+                        </ui:InterruptibleWhile.Body>
+                      </ui:InterruptibleWhile>
+                    </Sequence>
+                  </ActivityAction>
+                </ui:ForEach.Body>
+              </ui:ForEach>
+              <ui:ExcelApplicationScope Password="{x:Null}" DisplayName="Excel Application Scope" sap:VirtualizedContainerService.HintSize="744,331" sap2010:WorkflowViewState.IdRef="ExcelApplicationScope_1" InstanceCachePeriod="3000" WorkbookPath="Directorio Camara Panama.xlsx">
+                <ui:ExcelApplicationScope.Body>
+                  <ActivityAction x:TypeArguments="ui:WorkbookApplication">
+                    <ActivityAction.Argument>
+                      <DelegateInArgument x:TypeArguments="ui:WorkbookApplication" Name="ExcelWorkbookScope" />
+                    </ActivityAction.Argument>
+                    <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="416,196" sap2010:WorkflowViewState.IdRef="Sequence_26">
+                      <sap:WorkflowViewStateService.ViewState>
+                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                        </scg:Dictionary>
+                      </sap:WorkflowViewStateService.ViewState>
+                      <ui:ExcelWriteRange AddHeaders="True" DataTable="[dtEmpresaTabla]" DisplayName="Write Range" sap:VirtualizedContainerService.HintSize="354,111" sap2010:WorkflowViewState.IdRef="ExcelWriteRange_1" SheetName="Sheet1" StartingCell="A1" />
+                    </Sequence>
+                  </ActivityAction>
+                </ui:ExcelApplicationScope.Body>
+              </ui:ExcelApplicationScope>
+            </Sequence>
+          </ActivityAction>
+        </uix:NApplicationCard.Body>
+        <uix:NApplicationCard.TargetApp>
+          <uix:TargetApp Area="-8, -8, 1936, 1048" BrowserType="Chrome" IconBase64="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" InformativeScreenshot="b1941f11ef3f62fcee8c050641c5c7ee.jpg" Selector="&lt;html app='chrome.exe' title='Portal del Socio' /&gt;" Title="Portal del Socio" Url="https://mi.panacamara.com/directorio-socios?_csrfToken=mBekYpEXFP9I5VcXjs%2FeVAq1iGalh6VBwGCWsiF0lsd4ol2UWdaq6ar8J6aG433TKqPe8DS2TvmioDn4Er76cAyd3XbG16XhbI29UcS2wXj1Uq7UFRGi%2FxvBPKNo5Z%2FcmJ9DxL%2FQTbFLlOrFA4N%2Bmg%3D%3D&amp;razon_comercial=&amp;sector=&amp;grupo=&amp;_search=1" />
+        </uix:NApplicationCard.TargetApp>
+      </uix:NApplicationCard>
+    </Sequence>
+  </Sequence>
+</Activity>
